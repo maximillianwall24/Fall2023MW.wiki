@@ -1,0 +1,1 @@
+During this lab the only real problems I encountered were not knowing the country codes right away, which was easy to fix with a google search. That and I was just typing in the commands wrong a lot, the lab overall wasn’t too difficult since it was mostly just following commands and picking out some specific outputs that we got back.
